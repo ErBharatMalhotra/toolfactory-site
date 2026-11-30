@@ -8373,37 +8373,579 @@
         "ok formula-smoke",
         "ok internal-links"
       ]
+    },
+    {
+      "id": "tax-saver-investment-calculator",
+      "name": "Tax Saver Investment Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.tax80c",
+      "priority": 403,
+      "keyword": "tax saving calculator",
+      "description": "Tax Saver Investment Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "invested": 100000
+      },
+      "publishedAt": "2026-11-30T10:29:30.340Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "ist-to-gmt-converter",
+      "name": "IST to GMT Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "special.timezone",
+      "priority": 405,
+      "keyword": "ist to gmt converter",
+      "description": "IST to GMT Converter — free online tool. Offsets are read from your browser’s own timezone database, so daylight-saving changes are handled for the date you entered — not for today. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "dt": "2026-03-10T12:00",
+        "from": "Asia/Kolkata",
+        "to": "UTC"
+      },
+      "publishedAt": "2026-11-30T10:29:30.348Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "heart-rate-zone-calculator",
+      "name": "Heart Rate Zone Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.hrZones",
+      "priority": 405,
+      "keyword": "heart rate zone calculator",
+      "description": "Heart Rate Zone Calculator — free online tool. The Karvonen method beats plain percentages because it accounts for your resting heart rate. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "age": 30
+      },
+      "publishedAt": "2026-11-30T10:29:30.352Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "pregnancy-week-calculator",
+      "name": "Pregnancy Week Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.dueDate",
+      "priority": 406,
+      "keyword": "pregnancy week calculator",
+      "description": "Pregnancy Week Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "lmp": "2026-03-01",
+        "cycle": 28
+      },
+      "publishedAt": "2026-11-30T10:29:30.357Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "credit-hour-calculator",
+      "name": "Credit Hour Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "student.gpa",
+      "priority": 407,
+      "keyword": "credit hours calculator",
+      "description": "Credit Hour Calculator — free online tool. Credit-weighting is where self-calculations go wrong: an A in a 4-credit course pulls twice as hard as an A in a 2-credit lab. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "grades": "A, B, A",
+        "credits": "3, 4, 3"
+      },
+      "publishedAt": "2026-11-30T10:29:30.360Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "thesis-progress-calculator",
+      "name": "Thesis Progress Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.isWhatPercent",
+      "priority": 408,
+      "keyword": "thesis progress calculator",
+      "description": "Thesis Progress Calculator — free online tool. Use this when you know the two numbers and want the ratio as a percentage — test scores, conversion rates, what share of revenue a product brings in. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 7,
+        "y": 10
+      },
+      "publishedAt": "2026-11-30T10:29:30.364Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "sort-lines-alphabetically",
+      "name": "Sort Lines Alphabetically",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.sortLines",
+      "priority": 409,
+      "keyword": "sort lines alphabetically",
+      "description": "Sort Lines Alphabetically — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.368Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "meter-to-centimeter-converter",
+      "name": "Meter to Centimeter Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "unit.length",
+      "priority": 410,
+      "keyword": "meter to centimeter",
+      "description": "Meter to Centimeter Converter — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "from": "m",
+        "to": "cm",
+        "value": 1
+      },
+      "publishedAt": "2026-11-30T10:29:30.373Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "tsv-to-csv-converter",
+      "name": "TSV to CSV Converter",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.csvTools",
+      "priority": 410,
+      "keyword": "tsv to csv",
+      "description": "TSV to CSV Converter — free online tool. Paste straight from Excel or Sheets — they export TSV when you copy. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.377Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "group-randomizer",
+      "name": "Group Randomizer",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.teamGenerator",
+      "priority": 411,
+      "keyword": "random group generator",
+      "description": "Group Randomizer — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.382Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "gunning-fog-index-calculator",
+      "name": "Gunning Fog Index Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.readability",
+      "priority": 412,
+      "keyword": "gunning fog index calculator",
+      "description": "Gunning Fog Index Calculator — free online tool. Scores run 0–100: 60–70 is plain English, most news writing sits at 55–65, and legal text falls below 30. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.386Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "word-count-to-pages-converter",
+      "name": "Word Count to Pages Converter",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.wordsToPages",
+      "priority": 412,
+      "keyword": "words to pages converter",
+      "description": "Word Count to Pages Converter — free online tool. These are the standard estimates teachers and publishers assume, not typography. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.391Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "csv-validator",
+      "name": "CSV Validator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.csvValidator",
+      "priority": 412,
+      "keyword": "csv validator",
+      "description": "CSV Validator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.394Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.atbashCipher",
+      "priority": 413,
+      "keyword": "atbash cipher",
+      "description": "Atbash Cipher — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.397Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "schema-markup-generator",
+      "name": "Schema Markup Generator",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "seo.schemaGenerator",
+      "priority": 414,
+      "keyword": "schema markup generator",
+      "description": "Schema Markup Generator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.401Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "octal-to-decimal-converter",
+      "name": "Octal to Decimal Converter",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "special.numberBase",
+      "priority": 415,
+      "keyword": "octal to decimal",
+      "description": "Octal to Decimal Converter — free online tool. Computers store one number; bases are just ways of writing it. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "value": "377",
+        "from": "8",
+        "to": "10"
+      },
+      "publishedAt": "2026-11-30T10:29:30.404Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "package-json-validator",
+      "name": "Package.json Validator",
+      "category": "formatters",
+      "type": "FMT",
+      "primitive": "text.json",
+      "priority": 417,
+      "keyword": "package json validator",
+      "description": "Package.json Validator — free online tool. Formatting is done with the browser’s own JSON parser, so you get a real syntax error with the exact position instead of a guess. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.407Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "rem-calculator",
+      "name": "REM Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "dev.cssUnitConverter",
+      "priority": 417,
+      "keyword": "rem calculator",
+      "description": "REM Calculator — free online tool. rem is predictable because it always chains to the root; em compounds through nesting, which is why a button inside a heading can surprise you. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.410Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "tax-rebate-87a-calculator",
+      "name": "Tax Rebate 87A Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.tax87a",
+      "priority": 418,
+      "keyword": "rebate 87a calculator",
+      "description": "Tax Rebate 87A Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "income": 600000
+      },
+      "publishedAt": "2026-11-30T10:29:30.413Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "thumbnail-size-calculator",
+      "name": "Thumbnail Size Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.aspectRatio",
+      "priority": 419,
+      "keyword": "youtube thumbnail size",
+      "description": "Thumbnail Size Calculator — free online tool. Enter either dimension to get the matching one without distortion. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "width": 1280,
+        "height": 720,
+        "newWidth": 640
+      },
+      "publishedAt": "2026-11-30T10:29:30.416Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "blog-earning-calculator",
+      "name": "Blog Earning Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "seo.adRevenue",
+      "priority": 421,
+      "keyword": "blog earning calculator",
+      "description": "Blog Earning Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "pageviews": 250000,
+        "rpm": 0.9
+      },
+      "publishedAt": "2026-11-30T10:29:30.420Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "future-value-calculator",
+      "name": "Future Value Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.lumpsum",
+      "priority": 422,
+      "keyword": "future value calculator",
+      "description": "Future Value Calculator — free online tool. A lumpsum grows on the whole amount from day one, so it beats a staggered monthly plan when markets rise steadily. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "principal": 100000,
+        "rate": 10,
+        "years": 15
+      },
+      "publishedAt": "2026-11-30T10:29:30.423Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "reading-time-calculator",
+      "name": "Reading Time Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.readingTime",
+      "priority": 422,
+      "keyword": "reading time calculator",
+      "description": "Reading Time Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "input": "This is a sample paragraph used to estimate reading time for an article of average length."
+      },
+      "publishedAt": "2026-11-30T10:29:30.426Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "gst-invoice-number-generator",
+      "name": "GST Invoice Number Generator",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "text.slug",
+      "priority": 424,
+      "keyword": "gst invoice number generator",
+      "description": "GST Invoice Number Generator — free online tool. Slugs should stay short, use hyphens instead of underscores, and drop stop words where possible. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "input": "invoice 2026 001"
+      },
+      "publishedAt": "2026-11-30T10:29:30.429Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "sort-lines-numerically",
+      "name": "Sort Lines Numerically",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.sortLines",
+      "priority": 424,
+      "keyword": "sort lines numerically",
+      "description": "Sort Lines Numerically — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-11-30T10:29:30.432Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
     }
   ],
-  "updatedAt": "2026-11-23T09:40:15.743Z",
+  "updatedAt": "2026-11-30T10:29:30.432Z",
   "lastPublish": {
-    "at": "2026-11-23T09:40:15.743Z",
+    "at": "2026-11-30T10:29:30.432Z",
     "ids": [
-      "text-repeater",
-      "ist-to-est-converter",
-      "assignment-weight-calculator",
-      "coin-flip",
-      "json-schema-validator",
-      "caesar-cipher",
-      "viva-marks-calculator",
-      "csv-formatter",
-      "meter-to-kilometer-converter",
-      "chat-text-cleaner",
-      "flesch-kincaid-grade-calculator",
-      "decimal-to-hex-converter",
-      "htaccess-redirect-generator",
-      "px-to-em-converter",
-      "ovulation-calculator",
-      "cloud-storage-cost-calculator",
-      "text-reverser-word-order",
-      "aspect-ratio-for-stories",
-      "random-team-generator",
-      "yaml-validator",
-      "page-rpm-calculator",
-      "vigenere-cipher",
-      "compound-interest-half-yearly-calculator",
-      "aadhaar-validator",
-      "profit-margin-calculator"
+      "tax-saver-investment-calculator",
+      "ist-to-gmt-converter",
+      "heart-rate-zone-calculator",
+      "pregnancy-week-calculator",
+      "credit-hour-calculator",
+      "thesis-progress-calculator",
+      "sort-lines-alphabetically",
+      "meter-to-centimeter-converter",
+      "tsv-to-csv-converter",
+      "group-randomizer",
+      "gunning-fog-index-calculator",
+      "word-count-to-pages-converter",
+      "csv-validator",
+      "atbash-cipher",
+      "schema-markup-generator",
+      "octal-to-decimal-converter",
+      "package-json-validator",
+      "rem-calculator",
+      "tax-rebate-87a-calculator",
+      "thumbnail-size-calculator",
+      "blog-earning-calculator",
+      "future-value-calculator",
+      "reading-time-calculator",
+      "gst-invoice-number-generator",
+      "sort-lines-numerically"
     ],
     "count": 25
   }
