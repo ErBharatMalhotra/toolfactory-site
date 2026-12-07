@@ -8915,37 +8915,581 @@
         "ok formula-smoke",
         "ok internal-links"
       ]
+    },
+    {
+      "id": "markup-calculator",
+      "name": "Markup Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.ofWhat",
+      "priority": 426,
+      "keyword": "markup calculator",
+      "description": "Markup Calculator — free online tool. This is the everyday percentage case: GST on a price, a tip, a discount, a salary hike. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 20,
+        "y": 1000
+      },
+      "publishedAt": "2026-12-07T10:27:57.551Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "secret-santa-generator",
+      "name": "Secret Santa Generator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.secretSanta",
+      "priority": 426,
+      "keyword": "secret santa generator",
+      "description": "Secret Santa Generator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.557Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "sql-validator",
+      "name": "SQL Validator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.sqlValidator",
+      "priority": 427,
+      "keyword": "sql syntax checker",
+      "description": "SQL Validator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.562Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "ist-to-dubai-time-converter",
+      "name": "IST to Dubai Time Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "special.timezone",
+      "priority": 428,
+      "keyword": "ist to dubai time",
+      "description": "IST to Dubai Time Converter — free online tool. Offsets are read from your browser’s own timezone database, so daylight-saving changes are handled for the date you entered — not for today. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "dt": "2026-03-10T10:00",
+        "from": "Asia/Kolkata",
+        "to": "Asia/Dubai"
+      },
+      "publishedAt": "2026-12-07T10:27:57.573Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "morse-code-translator",
+      "name": "Morse Code Translator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.morseCode",
+      "priority": 428,
+      "keyword": "morse code translator",
+      "description": "Morse Code Translator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.578Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "max-heart-rate-calculator",
+      "name": "Max Heart Rate Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.hrZones",
+      "priority": 430,
+      "keyword": "max heart rate calculator",
+      "description": "Max Heart Rate Calculator — free online tool. The Karvonen method beats plain percentages because it accounts for your resting heart rate. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "age": 35
+      },
+      "publishedAt": "2026-12-07T10:27:57.585Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "course-completion-calculator",
+      "name": "Course Completion Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.isWhatPercent",
+      "priority": 431,
+      "keyword": "course completion percentage",
+      "description": "Course Completion Calculator — free online tool. Use this when you know the two numbers and want the ratio as a percentage — test scores, conversion rates, what share of revenue a product brings in. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 34,
+        "y": 48
+      },
+      "publishedAt": "2026-12-07T10:27:57.591Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "simple-vs-compound-interest-calculator",
+      "name": "Simple vs Compound Interest Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.simpleVsCompound",
+      "priority": 432,
+      "keyword": "simple vs compound interest calculator",
+      "description": "Simple vs Compound Interest Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "principal": 100000,
+        "rate": 10,
+        "years": 5
+      },
+      "publishedAt": "2026-12-07T10:27:57.595Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "centimeter-to-meter-converter",
+      "name": "Centimeter to Meter Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "unit.length",
+      "priority": 433,
+      "keyword": "centimeter to meter",
+      "description": "Centimeter to Meter Converter — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "from": "cm",
+        "to": "m",
+        "value": 1
+      },
+      "publishedAt": "2026-12-07T10:27:57.600Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "surcharge-calculator",
+      "name": "Surcharge Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.surcharge",
+      "priority": 433,
+      "keyword": "surcharge on income tax calculator",
+      "description": "Surcharge Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "income": 6000000
+      },
+      "publishedAt": "2026-12-07T10:27:57.606Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "prime-number-checker",
+      "name": "Prime Number Checker",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.primeChecker",
+      "priority": 434,
+      "keyword": "prime number checker",
+      "description": "Prime Number Checker — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "n": 97
+      },
+      "publishedAt": "2026-12-07T10:27:57.611Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "csv-to-json-converter",
+      "name": "CSV to JSON Converter",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.csvTools",
+      "priority": 435,
+      "keyword": "csv to json",
+      "description": "CSV to JSON Converter — free online tool. Paste straight from Excel or Sheets — they export TSV when you copy. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.619Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "utm-link-builder",
+      "name": "UTM Link Builder",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "seo.utmBuilder",
+      "priority": 436,
+      "keyword": "utm link builder",
+      "description": "UTM Link Builder — free online tool. Values are lower-cased and hyphenated on purpose: analytics treats Launch-Week and launch-week as two campaigns. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.626Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "baby-feeding-calculator",
+      "name": "Baby Feeding Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.babyFeed",
+      "priority": 436,
+      "keyword": "baby formula calculator",
+      "description": "Baby Feeding Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "weight": 5,
+        "ageMonths": 3
+      },
+      "publishedAt": "2026-12-07T10:27:57.630Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "pages-to-words-converter",
+      "name": "Pages to Words Converter",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.wordsToPages",
+      "priority": 437,
+      "keyword": "pages to words",
+      "description": "Pages to Words Converter — free online tool. These are the standard estimates teachers and publishers assume, not typography. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.634Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "typing-speed-calculator",
+      "name": "Typing Speed Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "text.typingSpeed",
+      "priority": 437,
+      "keyword": "typing speed test calculator",
+      "description": "Typing Speed Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "chars": 450,
+        "seconds": 60
+      },
+      "publishedAt": "2026-12-07T10:27:57.638Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "shuffle-lines",
+      "name": "Shuffle Lines",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.shuffleLines",
+      "priority": 439,
+      "keyword": "shuffle lines",
+      "description": "Shuffle Lines — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.643Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "video-bitrate-calculator",
+      "name": "Video Bitrate Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "social.bitrateCalc",
+      "priority": 440,
+      "keyword": "video bitrate calculator",
+      "description": "Video Bitrate Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "sizeGB": 2,
+        "minutes": 10
+      },
+      "publishedAt": "2026-12-07T10:27:57.647Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "mime-type-lookup",
+      "name": "MIME Type Lookup",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.mimeType",
+      "priority": 440,
+      "keyword": "mime type lookup",
+      "description": "MIME Type Lookup — free online tool. A wrong MIME type breaks real things: fonts refused by CORS policy, SVGs served as text and downloaded instead of rendered. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.652Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "random-picker-wheel",
+      "name": "Random Picker Wheel",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.randomPick",
+      "priority": 441,
+      "keyword": "random picker",
+      "description": "Random Picker Wheel — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.656Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "percentage-to-px-calculator",
+      "name": "Percentage to PX Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "image.dpiCalc",
+      "priority": 442,
+      "keyword": "percentage to pixel calculator",
+      "description": "Percentage to PX Calculator — free online tool. The same 1920 px image is a sharp 6×4-inch print at 300 DPI and a blurry A3 poster. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "width": 1200,
+        "inches": 12
+      },
+      "publishedAt": "2026-12-07T10:27:57.659Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "html-validator",
+      "name": "HTML Validator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.htmlValidator",
+      "priority": 442,
+      "keyword": "html validator",
+      "description": "HTML Validator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.664Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "sip-calculator-10-years",
+      "name": "SIP Calculator 10 Years",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.sip",
+      "priority": 443,
+      "keyword": "sip calculator 10 years",
+      "description": "SIP Calculator 10 Years — free online tool. The result depends entirely on how long you stay invested, not on timing the market. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "monthly": 10000,
+        "rate": 12,
+        "years": 10
+      },
+      "publishedAt": "2026-12-07T10:27:57.668Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "nato-alphabet-translator",
+      "name": "NATO Alphabet Translator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.natoAlphabet",
+      "priority": 443,
+      "keyword": "nato phonetic alphabet",
+      "description": "NATO Alphabet Translator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-07T10:27:57.672Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "kisan-credit-card-interest-calculator",
+      "name": "Kisan Credit Card Interest Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.simpleInterest",
+      "priority": 445,
+      "keyword": "kcc interest calculator",
+      "description": "Kisan Credit Card Interest Calculator — free online tool. Simple interest is charged only on the original principal, so the yearly interest stays identical for the whole tenure. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "principal": 200000,
+        "rate": 7,
+        "years": 1
+      },
+      "publishedAt": "2026-12-07T10:27:57.676Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
     }
   ],
-  "updatedAt": "2026-11-30T10:29:30.432Z",
+  "updatedAt": "2026-12-07T10:27:57.677Z",
   "lastPublish": {
-    "at": "2026-11-30T10:29:30.432Z",
+    "at": "2026-12-07T10:27:57.677Z",
     "ids": [
-      "tax-saver-investment-calculator",
-      "ist-to-gmt-converter",
-      "heart-rate-zone-calculator",
-      "pregnancy-week-calculator",
-      "credit-hour-calculator",
-      "thesis-progress-calculator",
-      "sort-lines-alphabetically",
-      "meter-to-centimeter-converter",
-      "tsv-to-csv-converter",
-      "group-randomizer",
-      "gunning-fog-index-calculator",
-      "word-count-to-pages-converter",
-      "csv-validator",
-      "atbash-cipher",
-      "schema-markup-generator",
-      "octal-to-decimal-converter",
-      "package-json-validator",
-      "rem-calculator",
-      "tax-rebate-87a-calculator",
-      "thumbnail-size-calculator",
-      "blog-earning-calculator",
-      "future-value-calculator",
-      "reading-time-calculator",
-      "gst-invoice-number-generator",
-      "sort-lines-numerically"
+      "markup-calculator",
+      "secret-santa-generator",
+      "sql-validator",
+      "ist-to-dubai-time-converter",
+      "morse-code-translator",
+      "max-heart-rate-calculator",
+      "course-completion-calculator",
+      "simple-vs-compound-interest-calculator",
+      "centimeter-to-meter-converter",
+      "surcharge-calculator",
+      "prime-number-checker",
+      "csv-to-json-converter",
+      "utm-link-builder",
+      "baby-feeding-calculator",
+      "pages-to-words-converter",
+      "typing-speed-calculator",
+      "shuffle-lines",
+      "video-bitrate-calculator",
+      "mime-type-lookup",
+      "random-picker-wheel",
+      "percentage-to-px-calculator",
+      "html-validator",
+      "sip-calculator-10-years",
+      "nato-alphabet-translator",
+      "kisan-credit-card-interest-calculator"
     ],
     "count": 25
   }
