@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tools.bharatdn.com/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://tools.bharatdn.com/tools/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tools.bharatdn.com/calculators/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://tools.bharatdn.com/converters/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://tools.bharatdn.com/formatters/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://tools.bharatdn.com/generators/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://tools.bharatdn.com/checkers/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://tools.bharatdn.com/about/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://tools.bharatdn.com/privacy/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://tools.bharatdn.com/terms/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://tools.bharatdn.com/disclaimer/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://tools.bharatdn.com/contact/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tools.bharatdn.com/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tools.bharatdn.com/calculators/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tools.bharatdn.com/converters/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tools.bharatdn.com/formatters/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tools.bharatdn.com/generators/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tools.bharatdn.com/checkers/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tools.bharatdn.com/about/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tools.bharatdn.com/privacy/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tools.bharatdn.com/terms/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tools.bharatdn.com/disclaimer/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tools.bharatdn.com/contact/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://tools.bharatdn.com/tools/age-calculator/</loc><lastmod>2026-09-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://tools.bharatdn.com/tools/percentage-calculator/</loc><lastmod>2026-09-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://tools.bharatdn.com/tools/emi-calculator/</loc><lastmod>2026-09-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -462,4 +462,29 @@
   <url><loc>https://tools.bharatdn.com/tools/sip-calculator-10-years/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://tools.bharatdn.com/tools/nato-alphabet-translator/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://tools.bharatdn.com/tools/kisan-credit-card-interest-calculator/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/image-file-size-estimator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/selling-price-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/rule-of-72-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/perquisite-tax-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/ist-to-singapore-time/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/prime-factorisation-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/nps-tax-benefit-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/baby-sleep-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/syllabus-tracker-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/words-per-minute-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/centimeter-to-millimeter-converter/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/time-duration-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/number-lines/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/target-heart-rate-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/name-picker-from-list/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/hreflang-tag-generator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/subject-average-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/css-validator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/pig-latin-translator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/base64-image-size-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/video-file-size-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/words-to-minutes-converter/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/cagr-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/cost-per-mille-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tools.bharatdn.com/tools/rsu-tax-calculator/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 </urlset>

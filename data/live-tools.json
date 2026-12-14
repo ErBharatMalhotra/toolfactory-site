@@ -9459,37 +9459,590 @@
         "ok formula-smoke",
         "ok internal-links"
       ]
+    },
+    {
+      "id": "image-file-size-estimator",
+      "name": "Image File Size Estimator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "image.compressionRatio",
+      "priority": 445,
+      "keyword": "image size estimator",
+      "description": "Image File Size Estimator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "original": 5,
+        "compressed": 1
+      },
+      "publishedAt": "2026-12-14T16:17:12.211Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "selling-price-calculator",
+      "name": "Selling Price Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.discount",
+      "priority": 447,
+      "keyword": "selling price calculator",
+      "description": "Selling Price Calculator — free online tool. Enter the percentage off, not the final price. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "price": 1500,
+        "discount": 15
+      },
+      "publishedAt": "2026-12-14T16:17:12.215Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "rule-of-72-calculator",
+      "name": "Rule of 72 Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.ruleOf72",
+      "priority": 447,
+      "keyword": "rule of 72 calculator",
+      "description": "Rule of 72 Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "rate": 12
+      },
+      "publishedAt": "2026-12-14T16:17:12.219Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "perquisite-tax-calculator",
+      "name": "Perquisite Tax Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.perquisite",
+      "priority": 448,
+      "keyword": "perquisite tax calculator",
+      "description": "Perquisite Tax Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "value": 200000
+      },
+      "publishedAt": "2026-12-14T16:17:12.224Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "ist-to-singapore-time",
+      "name": "IST to Singapore Time",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "special.timezone",
+      "priority": 449,
+      "keyword": "ist to singapore time",
+      "description": "IST to Singapore Time — free online tool. Offsets are read from your browser’s own timezone database, so daylight-saving changes are handled for the date you entered — not for today. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "dt": "2026-03-10T11:00",
+        "from": "Asia/Kolkata",
+        "to": "Asia/Singapore"
+      },
+      "publishedAt": "2026-12-14T16:17:12.231Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "prime-factorisation-calculator",
+      "name": "Prime Factorisation Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.primeFactors",
+      "priority": 449,
+      "keyword": "prime factorization calculator",
+      "description": "Prime Factorisation Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "n": 360
+      },
+      "publishedAt": "2026-12-14T16:17:12.235Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "nps-tax-benefit-calculator",
+      "name": "NPS Tax Benefit Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.nps",
+      "priority": 450,
+      "keyword": "nps tax benefit calculator",
+      "description": "NPS Tax Benefit Calculator — free online tool. The pension depends more on the annuity rate at age 60 than on anything you model today — a 6% annuity on a ₹2Cr corpus pays ₹40,000/month. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "monthly": 5000,
+        "rate": 10,
+        "years": 25
+      },
+      "publishedAt": "2026-12-14T16:17:12.239Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "baby-sleep-calculator",
+      "name": "Baby Sleep Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.babySleep",
+      "priority": 451,
+      "keyword": "baby sleep schedule calculator",
+      "description": "Baby Sleep Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "ageMonths": 6
+      },
+      "publishedAt": "2026-12-14T16:17:12.243Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "syllabus-tracker-calculator",
+      "name": "Syllabus Tracker Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.isWhatPercent",
+      "priority": 452,
+      "keyword": "syllabus completion calculator",
+      "description": "Syllabus Tracker Calculator — free online tool. Use this when you know the two numbers and want the ratio as a percentage — test scores, conversion rates, what share of revenue a product brings in. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 42,
+        "y": 60
+      },
+      "publishedAt": "2026-12-14T16:17:12.247Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "words-per-minute-calculator",
+      "name": "Words Per Minute Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "text.typingSpeed",
+      "priority": 452,
+      "keyword": "wpm calculator",
+      "description": "Words Per Minute Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "chars": 600,
+        "seconds": 120
+      },
+      "publishedAt": "2026-12-14T16:17:12.251Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "centimeter-to-millimeter-converter",
+      "name": "Centimeter to Millimeter Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "unit.length",
+      "priority": 454,
+      "keyword": "centimeter to millimeter",
+      "description": "Centimeter to Millimeter Converter — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "from": "cm",
+        "to": "mm",
+        "value": 1
+      },
+      "publishedAt": "2026-12-14T16:17:12.256Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "time-duration-calculator",
+      "name": "Time Duration Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "date.timeDuration",
+      "priority": 454,
+      "keyword": "time duration calculator",
+      "description": "Time Duration Calculator — free online tool. The wrap rule is what makes a 23:30→06:15 night shift come out as 6h 45m instead of a negative number. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "start": "09:30",
+        "end": "18:45"
+      },
+      "publishedAt": "2026-12-14T16:17:12.261Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "number-lines",
+      "name": "Number Lines",
+      "category": "formatters",
+      "type": "FMT",
+      "primitive": "text.numberLines",
+      "priority": 454,
+      "keyword": "add line numbers",
+      "description": "Number Lines — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.264Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "target-heart-rate-calculator",
+      "name": "Target Heart Rate Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.hrZones",
+      "priority": 455,
+      "keyword": "target heart rate calculator",
+      "description": "Target Heart Rate Calculator — free online tool. The Karvonen method beats plain percentages because it accounts for your resting heart rate. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "age": 28
+      },
+      "publishedAt": "2026-12-14T16:17:12.267Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "name-picker-from-list",
+      "name": "Name Picker from List",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.randomPick",
+      "priority": 456,
+      "keyword": "random name picker",
+      "description": "Name Picker from List — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.271Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "hreflang-tag-generator",
+      "name": "Hreflang Tag Generator",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "seo.hreflangGenerator",
+      "priority": 457,
+      "keyword": "hreflang generator",
+      "description": "Hreflang Tag Generator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.274Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "subject-average-calculator",
+      "name": "Subject Average Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "math.average",
+      "priority": 457,
+      "keyword": "subject average calculator",
+      "description": "Subject Average Calculator — free online tool. The average answers \"what is the typical value\" only when the numbers are spread evenly. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "list": "78, 85, 92, 67, 74"
+      },
+      "publishedAt": "2026-12-14T16:17:12.277Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "css-validator",
+      "name": "CSS Validator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.cssValidator",
+      "priority": 457,
+      "keyword": "css validator",
+      "description": "CSS Validator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.281Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "pig-latin-translator",
+      "name": "Pig Latin Translator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.pigLatin",
+      "priority": 458,
+      "keyword": "pig latin translator",
+      "description": "Pig Latin Translator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.284Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "base64-image-size-calculator",
+      "name": "Base64 Image Size Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "image.base64Size",
+      "priority": 460,
+      "keyword": "base64 image size",
+      "description": "Base64 Image Size Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "bytes": 250000
+      },
+      "publishedAt": "2026-12-14T16:17:12.287Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "video-file-size-calculator",
+      "name": "Video File Size Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "social.fileSizeCalc",
+      "priority": 461,
+      "keyword": "video size calculator",
+      "description": "Video File Size Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "bitrateMbps": 10,
+        "minutes": 5
+      },
+      "publishedAt": "2026-12-14T16:17:12.290Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "words-to-minutes-converter",
+      "name": "Words to Minutes Converter",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.speakingTime",
+      "priority": 462,
+      "keyword": "words to minutes",
+      "description": "Words to Minutes Converter — free online tool. Rehearsed speakers speed up and skip lines, so add a 10% buffer for pauses and slide transitions. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-14T16:17:12.294Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "cagr-calculator",
+      "name": "CAGR Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.cagr",
+      "priority": 462,
+      "keyword": "cagr calculator",
+      "description": "CAGR Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "initial": 100000,
+        "final": 250000,
+        "years": 5
+      },
+      "publishedAt": "2026-12-14T16:17:12.297Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "cost-per-mille-calculator",
+      "name": "Cost Per Mille Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "social.cpmCalc",
+      "priority": 463,
+      "keyword": "cpm revenue calculator",
+      "description": "Cost Per Mille Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "spend": 10000,
+        "impressions": 500000
+      },
+      "publishedAt": "2026-12-14T16:17:12.300Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "rsu-tax-calculator",
+      "name": "RSU Tax Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.perquisite",
+      "priority": 463,
+      "keyword": "rsu tax calculator india",
+      "description": "RSU Tax Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "value": 500000
+      },
+      "publishedAt": "2026-12-14T16:17:12.303Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
     }
   ],
-  "updatedAt": "2026-12-07T10:27:57.677Z",
+  "updatedAt": "2026-12-14T16:17:12.303Z",
   "lastPublish": {
-    "at": "2026-12-07T10:27:57.677Z",
+    "at": "2026-12-14T16:17:12.303Z",
     "ids": [
-      "markup-calculator",
-      "secret-santa-generator",
-      "sql-validator",
-      "ist-to-dubai-time-converter",
-      "morse-code-translator",
-      "max-heart-rate-calculator",
-      "course-completion-calculator",
-      "simple-vs-compound-interest-calculator",
-      "centimeter-to-meter-converter",
-      "surcharge-calculator",
-      "prime-number-checker",
-      "csv-to-json-converter",
-      "utm-link-builder",
-      "baby-feeding-calculator",
-      "pages-to-words-converter",
-      "typing-speed-calculator",
-      "shuffle-lines",
-      "video-bitrate-calculator",
-      "mime-type-lookup",
-      "random-picker-wheel",
-      "percentage-to-px-calculator",
-      "html-validator",
-      "sip-calculator-10-years",
-      "nato-alphabet-translator",
-      "kisan-credit-card-interest-calculator"
+      "image-file-size-estimator",
+      "selling-price-calculator",
+      "rule-of-72-calculator",
+      "perquisite-tax-calculator",
+      "ist-to-singapore-time",
+      "prime-factorisation-calculator",
+      "nps-tax-benefit-calculator",
+      "baby-sleep-calculator",
+      "syllabus-tracker-calculator",
+      "words-per-minute-calculator",
+      "centimeter-to-millimeter-converter",
+      "time-duration-calculator",
+      "number-lines",
+      "target-heart-rate-calculator",
+      "name-picker-from-list",
+      "hreflang-tag-generator",
+      "subject-average-calculator",
+      "css-validator",
+      "pig-latin-translator",
+      "base64-image-size-calculator",
+      "video-file-size-calculator",
+      "words-to-minutes-converter",
+      "cagr-calculator",
+      "cost-per-mille-calculator",
+      "rsu-tax-calculator"
     ],
     "count": 25
   }
