@@ -141,7 +141,7 @@
       "primitive": "text.case",
       "priority": 8,
       "keyword": "case converter",
-      "description": "This online case converter tool transforms your text to uppercase, lowercase, title case, or sentence case. Paste your text and convert.",
+      "description": "Case Converter — Convert text to uppercase, lowercase, title case and sentence case in your browser.",
       "contentSource": "ai",
       "publishedAt": "2026-09-24T15:03:17.063Z",
       "gate": [
@@ -1433,7 +1433,7 @@
       "primitive": "text.case",
       "priority": 80,
       "keyword": "uppercase converter",
-      "description": "Uppercase Converter — free online tool. Title case capitalises the first letter of each word and lowercases the rest, which is what headlines and column names usually need. Works on mobile and offline.",
+      "description": "Uppercase Converter — Convert text to uppercase and compare lowercase, title-case and sentence-case results in your browser.",
       "contentSource": "deterministic",
       "publishedAt": "2026-09-25T09:03:47.641Z",
       "gate": [
@@ -1851,7 +1851,7 @@
       "primitive": "text.case",
       "priority": 109,
       "keyword": "lowercase converter",
-      "description": "Lowercase Converter — free online tool. Title case capitalises the first letter of each word and lowercases the rest, which is what headlines and column names usually need. Works on mobile and offline.",
+      "description": "Lowercase Converter — Convert text to lowercase and compare uppercase, title-case and sentence-case results in your browser.",
       "contentSource": "deterministic",
       "publishedAt": "2026-09-25T09:03:47.778Z",
       "gate": [
@@ -2307,7 +2307,7 @@
       "primitive": "text.case",
       "priority": 138,
       "keyword": "title case converter",
-      "description": "Title Case Converter — free online tool. Title case capitalises the first letter of each word and lowercases the rest, which is what headlines and column names usually need. Works on mobile and offline.",
+      "description": "Title Case Converter — Capitalise the start of each word and lowercase the remaining letters, with other case results alongside it.",
       "contentSource": "deterministic",
       "publishedAt": "2026-09-25T09:03:47.879Z",
       "gate": [
@@ -3193,7 +3193,7 @@
       "primitive": "text.case",
       "priority": 196,
       "keyword": "capitalize words online",
-      "description": "Capitalize Words — free online tool. Title case capitalises the first letter of each word and lowercases the rest, which is what headlines and column names usually need. Works on mobile and offline.",
+      "description": "Capitalize Words — Capitalise the first letter of each word and lowercase the rest, then copy the result.",
       "contentSource": "deterministic",
       "defaults": {},
       "publishedAt": "2026-09-26T10:02:25.994Z",
