@@ -10012,37 +10012,594 @@
         "ok formula-smoke",
         "ok internal-links"
       ]
+    },
+    {
+      "id": "sip-calculator-20-years",
+      "name": "SIP Calculator 20 Years",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.sip",
+      "priority": 464,
+      "keyword": "sip calculator 20 years",
+      "description": "SIP Calculator 20 Years — free online tool. The result depends entirely on how long you stay invested, not on timing the market. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "monthly": 5000,
+        "rate": 12,
+        "years": 20
+      },
+      "publishedAt": "2026-12-21T07:46:39.906Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "square-root-calculator",
+      "name": "Square Root Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.squareRoot",
+      "priority": 464,
+      "keyword": "square root calculator",
+      "description": "Square Root Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "n": 144
+      },
+      "publishedAt": "2026-12-21T07:46:39.913Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "ip-subnet-calculator",
+      "name": "IP Subnet Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.subnetCalculator",
+      "priority": 465,
+      "keyword": "subnet calculator",
+      "description": "IP Subnet Calculator — free online tool. The −2 is the network and broadcast addresses, which hosts cannot use. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:39.920Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "mudra-loan-emi-calculator",
+      "name": "Mudra Loan EMI Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.emi",
+      "priority": 466,
+      "keyword": "mudra loan emi calculator",
+      "description": "Mudra Loan EMI Calculator — free online tool. The EMI is fixed for the whole tenure. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "principal": 500000,
+        "rate": 12,
+        "years": 3
+      },
+      "publishedAt": "2026-12-21T07:46:39.928Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "child-growth-percentile-calculator",
+      "name": "Child Growth Percentile Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.growthPercentile",
+      "priority": 466,
+      "keyword": "growth percentile calculator",
+      "description": "Child Growth Percentile Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "weight": 20,
+        "height": 110,
+        "age": 5,
+        "sex": "male"
+      },
+      "publishedAt": "2026-12-21T07:46:39.935Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "json-to-sql-insert",
+      "name": "JSON to SQL Insert",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.jsonToSql",
+      "priority": 467,
+      "keyword": "json to sql insert",
+      "description": "JSON to SQL Insert — free online tool. The first object's keys define the column list, so make sure every object shares the same shape (or accept nulls for the missing ones). Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:39.943Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "commission-calculator",
+      "name": "Commission Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.ofWhat",
+      "priority": 468,
+      "keyword": "commission calculator",
+      "description": "Commission Calculator — free online tool. This is the everyday percentage case: GST on a price, a tip, a discount, a salary hike. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 2.5,
+        "y": 450000
+      },
+      "publishedAt": "2026-12-21T07:46:39.950Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "find-and-replace",
+      "name": "Find and Replace",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.findReplace",
+      "priority": 469,
+      "keyword": "find and replace online",
+      "description": "Find and Replace — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:39.957Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "utc-to-ist-converter",
+      "name": "UTC to IST Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "special.timezone",
+      "priority": 470,
+      "keyword": "utc to ist converter",
+      "description": "UTC to IST Converter — free online tool. Offsets are read from your browser’s own timezone database, so daylight-saving changes are handled for the date you entered — not for today. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "dt": "2026-03-10T06:00",
+        "from": "UTC",
+        "to": "Asia/Kolkata"
+      },
+      "publishedAt": "2026-12-21T07:46:39.971Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "image-resolution-checker",
+      "name": "Image Resolution Checker",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "image.dpiCalc",
+      "priority": 470,
+      "keyword": "image resolution calculator",
+      "description": "Image Resolution Checker — free online tool. The same 1920 px image is a sharp 6×4-inch print at 300 DPI and a blurry A3 poster. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "width": 4000,
+        "inches": 16
+      },
+      "publishedAt": "2026-12-21T07:46:39.978Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "random-icebreaker-generator",
+      "name": "Random Icebreaker Generator",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "text.randomQuote",
+      "priority": 471,
+      "keyword": "icebreaker questions generator",
+      "description": "Random Icebreaker Generator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:39.985Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "javascript-validator",
+      "name": "JavaScript Validator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.jsValidator",
+      "priority": 472,
+      "keyword": "js syntax checker",
+      "description": "JavaScript Validator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:39.992Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "mock-test-analysis-calculator",
+      "name": "Mock Test Analysis Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "percent.isWhatPercent",
+      "priority": 473,
+      "keyword": "mock test analysis calculator",
+      "description": "Mock Test Analysis Calculator — free online tool. Use this when you know the two numbers and want the ratio as a percentage — test scores, conversion rates, what share of revenue a product brings in. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "x": 118,
+        "y": 200
+      },
+      "publishedAt": "2026-12-21T07:46:39.996Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "leetspeak-translator",
+      "name": "Leetspeak Translator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "dev.leetspeak",
+      "priority": 473,
+      "keyword": "leetspeak translator",
+      "description": "Leetspeak Translator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:40.003Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "millimeter-to-centimeter-converter",
+      "name": "Millimeter to Centimeter Converter",
+      "category": "converters",
+      "type": "CONV",
+      "primitive": "unit.length",
+      "priority": 475,
+      "keyword": "millimeter to centimeter",
+      "description": "Millimeter to Centimeter Converter — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "from": "mm",
+        "to": "cm",
+        "value": 1
+      },
+      "publishedAt": "2026-12-21T07:46:40.010Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "national-pension-scheme-return-calculator",
+      "name": "National Pension Scheme Return Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.nps",
+      "priority": 475,
+      "keyword": "nps return calculator",
+      "description": "National Pension Scheme Return Calculator — free online tool. The pension depends more on the annuity rate at age 60 than on anything you model today — a 6% annuity on a ₹2Cr corpus pays ₹40,000/month. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "monthly": 10000,
+        "rate": 9,
+        "years": 20
+      },
+      "publishedAt": "2026-12-21T07:46:40.016Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "xirr-calculator",
+      "name": "XIRR Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.xirr",
+      "priority": 477,
+      "keyword": "xirr calculator",
+      "description": "XIRR Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "invested": 500000,
+        "current": 750000,
+        "years": 4
+      },
+      "publishedAt": "2026-12-21T07:46:40.020Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "canonical-tag-generator",
+      "name": "Canonical Tag Generator",
+      "category": "generators",
+      "type": "GEN",
+      "primitive": "seo.metaTagGenerator",
+      "priority": 478,
+      "keyword": "canonical tag generator",
+      "description": "Canonical Tag Generator — free online tool. The tag generator deliberately skips meta keywords — Google has ignored them since 2009 and competitors only use them to profile your targets. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:40.025Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "epf-withdrawal-tax-calculator",
+      "name": "EPF Withdrawal Tax Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "finance.epfTax",
+      "priority": 478,
+      "keyword": "epf withdrawal tax calculator",
+      "description": "EPF Withdrawal Tax Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "years": 3,
+        "amount": 200000
+      },
+      "publishedAt": "2026-12-21T07:46:40.031Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "hours-worked-calculator",
+      "name": "Hours Worked Calculator",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "date.timeDuration",
+      "priority": 479,
+      "keyword": "hours worked calculator",
+      "description": "Hours Worked Calculator — free online tool. The wrap rule is what makes a 23:30→06:15 night shift come out as 6h 45m instead of a negative number. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "start": "09:00",
+        "end": "17:30"
+      },
+      "publishedAt": "2026-12-21T07:46:40.036Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "cube-root-calculator",
+      "name": "Cube Root Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "math.cubeRoot",
+      "priority": 479,
+      "keyword": "cube root calculator",
+      "description": "Cube Root Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "n": 27
+      },
+      "publishedAt": "2026-12-21T07:46:40.041Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "blood-pressure-category-checker",
+      "name": "Blood Pressure Category Checker",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "health.bpCategory",
+      "priority": 481,
+      "keyword": "blood pressure chart calculator",
+      "description": "Blood Pressure Category Checker — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "systolic": 128,
+        "diastolic": 82
+      },
+      "publishedAt": "2026-12-21T07:46:40.046Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "streaming-data-usage-calculator",
+      "name": "Streaming Data Usage Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "social.dataUsage",
+      "priority": 482,
+      "keyword": "data usage streaming calculator",
+      "description": "Streaming Data Usage Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "quality": "hd",
+        "hours": 2
+      },
+      "publishedAt": "2026-12-21T07:46:40.050Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "seo-roi-calculator",
+      "name": "SEO ROI Calculator",
+      "category": "calculators",
+      "type": "CALC",
+      "primitive": "seo.roiCalc",
+      "priority": 484,
+      "keyword": "seo roi calculator",
+      "description": "SEO ROI Calculator — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {
+        "cost": 50000,
+        "revenue": 200000
+      },
+      "publishedAt": "2026-12-21T07:46:40.058Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
+    },
+    {
+      "id": "wildcard-replace",
+      "name": "Wildcard Replace",
+      "category": "checkers",
+      "type": "CHK",
+      "primitive": "text.findReplace",
+      "priority": 484,
+      "keyword": "wildcard replace online",
+      "description": "Wildcard Replace — free online tool. Fast, private, no signup. Works on mobile and offline.",
+      "contentSource": "deterministic",
+      "defaults": {},
+      "publishedAt": "2026-12-21T07:46:40.064Z",
+      "gate": [
+        "ok js-syntax",
+        "ok no-external-calls",
+        "ok html-validity",
+        "ok formula-smoke",
+        "ok internal-links"
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T16:17:12.303Z",
+  "updatedAt": "2026-12-21T07:46:40.064Z",
   "lastPublish": {
-    "at": "2026-12-14T16:17:12.303Z",
+    "at": "2026-12-21T07:46:40.064Z",
     "ids": [
-      "image-file-size-estimator",
-      "selling-price-calculator",
-      "rule-of-72-calculator",
-      "perquisite-tax-calculator",
-      "ist-to-singapore-time",
-      "prime-factorisation-calculator",
-      "nps-tax-benefit-calculator",
-      "baby-sleep-calculator",
-      "syllabus-tracker-calculator",
-      "words-per-minute-calculator",
-      "centimeter-to-millimeter-converter",
-      "time-duration-calculator",
-      "number-lines",
-      "target-heart-rate-calculator",
-      "name-picker-from-list",
-      "hreflang-tag-generator",
-      "subject-average-calculator",
-      "css-validator",
-      "pig-latin-translator",
-      "base64-image-size-calculator",
-      "video-file-size-calculator",
-      "words-to-minutes-converter",
-      "cagr-calculator",
-      "cost-per-mille-calculator",
-      "rsu-tax-calculator"
+      "sip-calculator-20-years",
+      "square-root-calculator",
+      "ip-subnet-calculator",
+      "mudra-loan-emi-calculator",
+      "child-growth-percentile-calculator",
+      "json-to-sql-insert",
+      "commission-calculator",
+      "find-and-replace",
+      "utc-to-ist-converter",
+      "image-resolution-checker",
+      "random-icebreaker-generator",
+      "javascript-validator",
+      "mock-test-analysis-calculator",
+      "leetspeak-translator",
+      "millimeter-to-centimeter-converter",
+      "national-pension-scheme-return-calculator",
+      "xirr-calculator",
+      "canonical-tag-generator",
+      "epf-withdrawal-tax-calculator",
+      "hours-worked-calculator",
+      "cube-root-calculator",
+      "blood-pressure-category-checker",
+      "streaming-data-usage-calculator",
+      "seo-roi-calculator",
+      "wildcard-replace"
     ],
     "count": 25
   }
